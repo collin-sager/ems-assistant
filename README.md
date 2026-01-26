@@ -1,42 +1,14 @@
-# Motivation 
-
-Volunteer firefighters, especially in rural areas, may not have official EMT/Paramedic certifications. If they do, they still will not have as many repetitions as career providers to keep skills fresh. The goal of this app is to provide quick access to basic first aid and improved on-scene note-taking ability to volunteer EMS providers.
-
 # Purpose 
 
-The idea is a mobile app that: 
+Volunteer firefighters, especially in rural areas, may not have official EMT/Paramedic certifications. If they do, they still will not have as many repetitions as career providers to keep skills fresh. The goal of this app is to provide quick access to basic first aid and improved on-scene note-taking ability to volunteer EMS providers. This application...
 
 1. Guides non-EMS responders in collecting structured patient information and vitals. 
 
-2. Provides safe, low-level care reminders rooted in established first aid and baseline EMS protocols.
+2. Does: Provides safe, low-level care reminders rooted in established first aid and baseline EMS protocols.
+   
+3. Does Not: Make diagnostic claims or recommend medication dosing/administration or invasive procedures.
 
-3. Generates a clear, shareable report to make handoffs to EMS teams smoother and more reliable. 
-
-The goal is not to diagnose or replace EMS providers, but to bridge the gap between first-arrival responders and advanced care, while improving communication and consistency.
-
-## Scope of Care Examples 
-
-The app would focus on non-consequential, low-risk interventions such as: 
-
-* *Positioning*: recovery position, keeping stroke patients upright, elevating legs in suspected shock.
-
-* *Comfort measures*: covering for warmth, encouraging calm breathing, monitoring changes. 
-
-* *Basic first aid*: bleeding control, burn cooling and dressing, immobilizing an injured limb. 
-
-* *Protocol reminders*: FAST stroke check, noting last known well time, SAMPLE/OPQRST history prompts.
-
-* *Vital tracking*: structured entry for heart rate, breathing, and repeating over time. 
-
-## Boundaries 
-
-* No medication dosing or administration guidance. 
-
-* No invasive procedures. 
-
-* No diagnostic claims. 
-
-* Framed strictly as checklists, reminders, and documentation tools.
+4. Generates a clear, shareable report to make handoffs to EMS teams smoother and more reliable.
 
 ---
 
